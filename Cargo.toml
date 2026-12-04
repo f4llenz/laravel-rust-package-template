@@ -1,0 +1,26 @@
+[package]
+name = "laravel-example-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "Replace with one sentence on what the package does for Laravel Rust."
+repository = "https://github.com/f4llenz/laravel-example-rust"
+documentation = "https://docs.rs/laravel-example-rust"
+readme = "README.md"
+keywords = ["laravel"]
+categories = ["web-programming"]
+include = ["/src/", "/README.md", "/LICENSE.md", "/CHANGELOG.md"]
+
+[lib]
+name = "laravel_example"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+
+[lints.rust]
+missing_docs = "warn"
+missing_debug_implementations = "warn"
