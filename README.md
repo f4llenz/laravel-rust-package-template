@@ -10,6 +10,8 @@ Template for a Laravel Rust package. CI, releases and Renovate come from the sha
    - `src/lib.rs`: the crate overview.
    - `SECURITY.md`: the advisory link.
    - This README: replace it with the package's own README.
+
+   Then run `cargo update --workspace` to put the new name in `Cargo.lock`. CI builds with `--locked`.
 2. Run `bin/package-settings.sh f4llenz/<repo>` from f4llenz/.github, after the first push to
    `main`.
 3. Add the repository to the matrix in f4llenz/.github `.github/workflows/framework-canary.yml`.
