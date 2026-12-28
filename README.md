@@ -7,9 +7,9 @@ Template for a Laravel Rust package. CI, releases and Renovate come from the sha
 
 1. Replace `example` everywhere:
    - `Cargo.toml`: name, `[lib] name`, description, repository, documentation, keywords.
-   - `src/lib.rs`: the crate overview.
    - `SECURITY.md`: the advisory link.
-   - This README: replace it with the package's own README.
+   - This README: replace it with the package's own README. `src/lib.rs` includes it as the crate
+     documentation.
 
    Then run `cargo update --workspace` to put the new name in `Cargo.lock`. CI builds with `--locked`.
 2. Run `bin/package-settings.sh f4llenz/<repo>` from f4llenz/.github, after the first push to
